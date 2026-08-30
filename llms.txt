@@ -1,0 +1,19 @@
+# course-deadline-fanout-fanout-edtech-typescript-m
+
+> Fan out typed course deadline messages to learners and publish a cohort delivery report for educators.
+
+## What this repository proves
+
+User outcome: A tested domain pattern for expanding one course delivery into learner deadlines and an educator cohort report.
+Use case: course-deadline-fanout
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `publishQueueMessage(`
+
+Infrai capabilities used: queue.publish
+Runnable entry points: see README.md
+Verification sources: `test/course_fanout.test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
